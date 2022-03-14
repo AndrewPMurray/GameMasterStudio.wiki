@@ -62,6 +62,17 @@
 * `dungeon_master` references `Users` table
 
 
+# CampaignUsers
+
+| column name    | data type    | details               |
+|----------------|--------------|-----------------------|
+| id             | integer      | not null, primary key |
+| user_id        | integer      | not null, foreign key |
+| campaign_id    | integer      | not null, foreign key |
+
+* `user_id` references `Users` table
+* `campaign_id` references `Campaigns` table
+
 # Sections
 
 | column name | data type    | details               |
