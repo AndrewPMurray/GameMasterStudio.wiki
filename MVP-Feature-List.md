@@ -18,5 +18,5 @@
 * Users who own a campaign can create, edit, and delete sections and articles related to that campaign
 * Users who are part of a campaign but don't own it can create and edit sections and articles related to that campaign
 
-## 5. Campaign Search
+## 4. Campaign Search
 * Logged in users can type into a search bar to find sections or articles related to the campaign they're currently in
