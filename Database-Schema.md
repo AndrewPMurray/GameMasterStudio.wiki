@@ -46,6 +46,7 @@
 | features          | text         |                       |
 | biography         | text         |                       |
 | campaign_id       | int          | foreign key           |
+| user_id           | int          | not null, foreign key |
 
 * `campaign_id` references `Campaigns` table
 
