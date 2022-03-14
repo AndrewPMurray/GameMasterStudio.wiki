@@ -44,6 +44,7 @@
 | silver_pieces     | integer      | not null              |
 | copper_pieces     | integer      | not null              |
 | features          | text         |                       |
+| biography         | text         |                       |
 | campaign_id       | int          | foreign key           |
 
 * `campaign_id` references `Campaigns` table
