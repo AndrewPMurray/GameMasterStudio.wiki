@@ -62,6 +62,7 @@
 | owner          | integer      | not null, foreign key |
 | dungeon_master | integer      | foreign key           |
 
+* `owner` references `Users` table
 * `dungeon_master` references `Users` table
 
 
