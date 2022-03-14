@@ -49,6 +49,7 @@
 | user_id           | int          | not null, foreign key |
 
 * `campaign_id` references `Campaigns` table
+* `user_id` references `Users` table
 
 
 # Campaigns
