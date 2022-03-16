@@ -38,8 +38,8 @@
 | temporary_hp      | integer      | not null              |
 | hit_dice_total    | integer      | not null              |
 | hit_dice          | integer      | not null              |
-| weapons           | string(1000) | not null              |
-| equipment         | string(1000) | not null              |
+| weapons           | text         |                       |
+| equipment         | text         |                       |
 | gold_pieces       | integer      | not null              |
 | silver_pieces     | integer      | not null              |
 | copper_pieces     | integer      | not null              |
