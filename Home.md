@@ -1,1 +1,1 @@
-Welcome to the DungeonSeeker wiki!
+Welcome to the GameMasterStudio wiki!
