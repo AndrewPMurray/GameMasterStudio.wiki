@@ -2,7 +2,7 @@
 ![Landing drawio](https://user-images.githubusercontent.com/92741849/158272538-8a32ac58-0e68-47f3-b962-38242df660bc.png)
 
 ## User Home
-![Landing drawio](https://user-images.githubusercontent.com/92741849/158522914-6f4c6b6b-d4a2-46e4-adb4-8f9e11cf3391.png)
+![UserHome drawio](https://user-images.githubusercontent.com/92741849/158859064-d0d59e94-05e5-4a60-a132-1f8e17ab93d8.png)
 
 ## Character Creation
 ![Character Creation drawio](https://user-images.githubusercontent.com/92741849/158272625-1e487e7d-ecaf-4808-a13f-a9d0ba7a4822.png)
