@@ -31,7 +31,6 @@
 | wisdom            | integer      | not null              |
 | charisma          | integer      | not null              |
 | armor_class       | integer      | not null              |
-| initiative        | integer      | not null              |
 | speed             | integer      | not null              |
 | max_hp            | integer      | not null              |
 | current_hp        | integer      | not null              |
@@ -60,10 +59,10 @@
 | title          | string(50)   | not null              |
 | description    | text         |                       |
 | owner          | integer      | not null, foreign key |
-| dungeon_master | integer      | foreign key           |
+| game_master_id | integer      | foreign key           |
 
 * `owner` references `Users` table
-* `dungeon_master` references `Users` table
+* `game_master_id` references `Users` table
 
 
 # CampaignUsers
