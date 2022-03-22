@@ -1,4 +1,5 @@
-![drawSQL-export-2022-03-16_01_34](https://user-images.githubusercontent.com/92741849/158523371-be678c64-0ec1-4321-b708-9fa1628a9006.png)
+![db_schema](https://user-images.githubusercontent.com/92741849/159524865-ae3995fa-1367-4cbe-97ca-2c9863da7708.png)
+
 
 # Users
 
