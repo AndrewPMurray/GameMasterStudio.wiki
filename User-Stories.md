@@ -46,6 +46,8 @@
 ### View & Edit Campaign Sections & Articles
   * As an authorized and logged-in user:
        - [X] I can view all details of a campaign I have been invited to, including characters in the campaign, sections, and articles
-       - [X] I can create and edit sections and articles
-       - [ ] If I am the owner of the campaign, I can delete sections or articles
+       - [X] I can create and edit sections
+       - [X] If I am the campaign owner, I can delete sections
+       - [ ] I can create and edit articles
+       - [ ] If I am the owner of the campaign, I can delete articles
        - [X] If I have not been invited to a campaign or I do not own that campaign, a page will display letting me know that the page cannot be found
