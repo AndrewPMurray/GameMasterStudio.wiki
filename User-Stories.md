@@ -53,4 +53,4 @@
  ## Search (Bonus)
 ### Search in campaigns
   * As an authorized and logged-in user:
-       - [ ] If I own a campaign, or I have been invited to one, I can search on the campaign to find articles by title or content, based on my search input.
+       - [X] If I own a campaign, or I have been invited to one, I can search on the campaign to find articles by title or content, based on my search input.
